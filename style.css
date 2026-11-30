@@ -191,7 +191,6 @@ h2 {
   transform: scale(.98);
 }
 
-/* Botão Buscar rotas */
 
 .btn.primary {
   background: var(--accent);
@@ -212,13 +211,11 @@ h2 {
   border-color: var(--accent-dark);
 }
 
-/* Botões menores */
-
 .btn.small {
   padding: 9px 11px;
   font-size: 12px;
 }
-/* Ícones dos botões */
+
 .btn svg {
   width: 17px;
   height: 17px;
@@ -307,7 +304,7 @@ h2 {
   background: #292929;
   border-color: var(--silver);
 }
-/* Rota selecionada */
+
 .route.active {
   border: 1px solid var(--silver);
   background: var(--route-active);
@@ -317,7 +314,7 @@ h2 {
 .route.active:hover:not(:disabled) {
   background: #292929;
 }
-/* Informações das rotas */
+
 .route small {
   display: block;
   color: var(--muted);
@@ -405,7 +402,7 @@ h2 {
 .leaflet-container a.leaflet-popup-close-button:hover {
   color: var(--text);
 }
-/* Botões de zoom */
+
 .leaflet-bar a {
   background: var(--panel);
   color: var(--text);
@@ -421,7 +418,7 @@ h2 {
   background: var(--field);
   color: #777777;
 }
-/* Créditos do mapa */
+
 .leaflet-container .leaflet-control-attribution {
   background: #ffffffd9;
   color: #333333;
