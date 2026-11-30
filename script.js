@@ -57,7 +57,6 @@ const baseMap = L.tileLayer(
 const routeLayer = L.layerGroup().addTo(map);
 const pointLayer = L.layerGroup().addTo(map);
 
-
 baseMap.on('loading', () => {
   console.log('SECURWAY | Carregando mapa...');
 });
@@ -72,7 +71,7 @@ baseMap.on('tileerror', e => {
     e.tile.src
   );
 });
-// Ajuste após o carregamento da página
+
 window.addEventListener('load', () => {
   map.invalidateSize({
     pan: false
@@ -426,8 +425,6 @@ function bounds() {
 
 }
 $('ajustar').onclick = bounds;
-
-// DESENHO E SELEÇÃO DAS ROTAS
 
 function draw() {
   routeLayer.clearLayers();
